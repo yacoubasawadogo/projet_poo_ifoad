@@ -1,3 +1,6 @@
+# Auteurs
+SAWADOGO Yacouba et TAPSOBA Kiswendsida Alice Nicole
+
 # Simulateur de Gestion de Restaurant
 
 Un simulateur de gestion de restaurant interactif développé en Python, utilisant le paradigme de la Programmation Orientée Objet (POO) pour modéliser le fonctionnement quotidien d'un établissement. Ce projet permet de gérer un menu, des employés, des tables et de suivre les finances du restaurant à travers une interface en ligne de commande (CLI) conviviale.
